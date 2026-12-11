@@ -2,7 +2,7 @@
 
 ตัวอย่างพระปิดตาที่ผู้ศึกษาให้ข้อมูลว่าเป็นพระแท้
 
-Knowledge Contributor: Sophon Phunuu
+Knowledge Contributor: Thai Amulet Heritage Research
 
 ## หลักการพิจารณา
 - พิมพ์ทรงและเส้นสาย
