@@ -1,5 +1,5 @@
-# Sophon Phunuu Amulet Knowledge Base
-## ฐานความรู้การวิเคราะห์พระเครื่อง โดยคุณโสภณ ภู่หนู
+# Thai Amulet Heritage Research Amulet Knowledge Base
+## ฐานความรู้การวิเคราะห์พระเครื่อง โดยคุณThai Amulet Heritage Research (TAHR)
 
 ### 🔍 Thai Amulet Authentication & Analysis
 
@@ -77,7 +77,7 @@
 ## 🌍 English Description
 
 This knowledge base documents traditional Thai
-amulet analysis methods shared by Sophon Phunuu.
+amulet analysis methods shared by Thai Amulet Heritage Research.
 
 The project focuses on Luang Pu Eiam,
 Wat Saphan Sung, Phra Pidta amulets.
@@ -101,7 +101,7 @@ from independently verified findings.
 
 ## 👤 Knowledge Contributor
 
-**Sophon Phunuu (โสภณ ภู่หนู)**
+**Thai Amulet Heritage Research (Thai Amulet Heritage Research (TAHR))**
 
 Traditional Thai Amulet Study & Analysis
 
