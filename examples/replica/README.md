@@ -1,8 +1,8 @@
 # Replica Amulet Examples
 ## ฐานข้อมูลพระปลอมและพระสร้างเลียนแบบ
 
-**Knowledge Contributor: Sophon Phunuu**
-**ผู้ถ่ายทอดความรู้: โสภณ ภู่หนู**
+**Knowledge Contributor: Thai Amulet Heritage Research**
+**ผู้ถ่ายทอดความรู้: Thai Amulet Heritage Research (TAHR)**
 
 ฐานข้อมูลนี้รวบรวมตัวอย่างพระปิดตาหลวงปู่เอี่ยม ปฐมนาม
 ที่ผู้ศึกษาให้ข้อมูลว่าเป็นพระปลอมหรือพระสร้างเลียนแบบ
