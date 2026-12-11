@@ -1,8 +1,8 @@
 # ฐานข้อมูลตัวอย่างพระปิดตาหลวงปู่เอี่ยม ปฐมนาม
 
-## Sophon Phunuu Amulet Reference Collection
+## Thai Amulet Heritage Research Amulet Reference Collection
 
-ผู้ถ่ายทอดความรู้: โสภณ ภู่หนู
+ผู้ถ่ายทอดความรู้: Thai Amulet Heritage Research (TAHR)
 
 ฐานข้อมูลนี้รวบรวมภาพพระปิดตาเพื่อศึกษา
 ความแตกต่างระหว่างพระแท้และพระสร้างเลียนแบบ
